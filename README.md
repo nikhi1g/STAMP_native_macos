@@ -1,5 +1,7 @@
 <h1 align="center"><a href="https://github.com/donovan-h-parks/STAMP">Get STAMP 3 from its original author, Donovan Parks</a></h1>
 
+<p align="center">This macOS version was last updated on October 28, 2026 (2.1.10). Later versions can be found from the official source, now in active development: <a href="https://github.com/donovan-h-parks/STAMP">https://github.com/donovan-h-parks/STAMP</a></p>
+
 <p align="center">STAMP 3 is in alpha; this repository stays available as the native macOS port of STAMP 2.1.3.</p>
 
 # STAMP for macOS (Apple Silicon)
