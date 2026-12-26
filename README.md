@@ -1,3 +1,5 @@
+> **STAMP 3 is out in alpha from its original author, Donovan Parks: <https://github.com/donovan-h-parks/STAMP>.** This repository stays available as the native macOS port of STAMP 2.1.3.
+
 # STAMP for macOS (Apple Silicon)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23754637.svg)](https://doi.org/10.5281/zenodo.23754637)
